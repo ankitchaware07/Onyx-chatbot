@@ -95,7 +95,7 @@ jobs:
       # same commit: a pinned release would lag behind the outputs used here.
       # go.sum verifies every module. No cache, so a poisoned cache entry
       # cannot reach a release build.
-      - uses: actions/setup-go@b7ad1dad31e06c5925ef5d2fc7ad053ef454303e # ratchet:actions/setup-go@v5
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # ratchet:actions/setup-go@v5
         with:
           go-version-file: tools/ods/go.mod
           cache: false
@@ -380,7 +380,7 @@ jobs:
           aws-role-arn: ${{ secrets.AWS_OIDC_ROLE_ARN }}
           ecr-registry: ${{ vars.ECR_REGISTRY }}
 
-      - uses: actions/setup-go@b7ad1dad31e06c5925ef5d2fc7ad053ef454303e
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5
         with:
           go-version-file: microvm/go.mod
           cache: false
@@ -488,7 +488,7 @@ jobs:
           aws-role-arn: ${{ secrets.AWS_OIDC_ROLE_ARN }}
           ecr-registry: ${{ vars.ECR_REGISTRY }}
 
-      - uses: actions/setup-go@b7ad1dad31e06c5925ef5d2fc7ad053ef454303e
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5
         with:
           go-version-file: microvm/go.mod
           cache: false
@@ -563,7 +563,7 @@ jobs:
           aws-role-arn: ${{ secrets.AWS_OIDC_ROLE_ARN }}
           ecr-registry: ${{ vars.ECR_REGISTRY }}
 
-      - uses: actions/setup-go@b7ad1dad31e06c5925ef5d2fc7ad053ef454303e # ratchet:actions/setup-go@v5
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # ratchet:actions/setup-go@v5
         with:
           go-version-file: microvm/go.mod
           cache: false
@@ -643,7 +643,7 @@ jobs:
       # same commit: a pinned release would lag behind the outputs used here.
       # go.sum verifies every module. No cache, so a poisoned cache entry
       # cannot reach a release build.
-      - uses: actions/setup-go@b7ad1dad31e06c5925ef5d2fc7ad053ef454303e # ratchet:actions/setup-go@v5
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # ratchet:actions/setup-go@v5
         with:
           go-version-file: tools/ods/go.mod
           cache: false
@@ -2365,7 +2365,7 @@ jobs:
       # The search asks `ods release classify` which tags build the standalone
       # web image: a cloud tag also publishes onyx-web-server, with the cloud
       # app. No cache, as in determine-builds.
-      - uses: actions/setup-go@b7ad1dad31e06c5925ef5d2fc7ad053ef454303e # ratchet:actions/setup-go@v5
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # ratchet:actions/setup-go@v5
         with:
           go-version-file: tools/ods/go.mod
           cache: false
@@ -2461,7 +2461,7 @@ jobs:
         with:
           aws-role-arn: ${{ secrets.AWS_OIDC_ROLE_ARN }}
           ecr-registry: ${{ vars.ECR_REGISTRY }}
-      - uses: actions/setup-go@b7ad1dad31e06c5925ef5d2fc7ad053ef454303e # ratchet:actions/setup-go@v5
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # ratchet:actions/setup-go@v5
         with:
           go-version-file: microvm/go.mod
           cache: false
